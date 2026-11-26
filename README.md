@@ -12,7 +12,7 @@ One one-star review of Monday: one star for Monday. It arrived uninvited, stayed
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (156 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (154 characters, one line, deterministic).
 
 ---
 
